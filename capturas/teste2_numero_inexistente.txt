@@ -1,0 +1,86 @@
+================================================================================
+CAPTURA DE TELA - TESTE 2: NÚMERO INEXISTENTE (111)
+================================================================================
+
+$ java D
+
+[D 23:57:23.089] Distribuidor D iniciado
+[D 23:57:23.089] Servidores configurados: 3
+
+Quantos elementos deseja no vetor? 500
+[D 23:57:23.125] Gerando vetor com 500 elementos...
+[D 23:57:23.138] Vetor gerado em 13ms
+
+Deseja exibir o vetor na tela? (s/n): n
+
+Deseja procurar um número que NÃO existe no vetor (111)? (s/n): s
+[D 23:57:23.143] Procurando número inexistente: 111
+[D 23:57:23.152] Dividindo vetor em 3 partes de ~166 elementos
+[D 23:57:23.152] Parte 1: 168 elementos
+[D 23:57:23.152] Parte 2: 166 elementos
+[D 23:57:23.152] Parte 3: 166 elementos
+
+[D 23:57:23.152] Iniciando distribuição para servidores...
+[D 23:57:23.201] Conectando ao servidor 127.0.0.1:12345
+[D 23:57:23.201] Conectando ao servidor 127.0.0.1:12345
+[D 23:57:23.201] Conectando ao servidor 127.0.0.1:12345
+[D 23:57:23.212] Conectado a 127.0.0.1
+[D 23:57:23.212] Conectado a 127.0.0.1
+[D 23:57:23.212] Conectado a 127.0.0.1
+[D 23:57:23.225] Enviando pedido para 127.0.0.1 - 168 elementos
+[D 23:57:23.286] Resposta recebida de 127.0.0.1: 0 ocorrências
+[D 23:57:23.287] Comunicado de encerramento enviado para 127.0.0.1
+[D 23:57:23.288] Conexão com 127.0.0.1 encerrada
+[D 23:57:23.288] Enviando pedido para 127.0.0.1 - 166 elementos
+[D 23:57:23.332] Resposta recebida de 127.0.0.1: 0 ocorrências
+[D 23:57:23.333] Comunicado de encerramento enviado para 127.0.0.1
+[D 23:57:23.333] Conexão com 127.0.0.1 encerrada
+[D 23:57:23.334] Enviando pedido para 127.0.0.1 - 166 elementos
+[D 23:57:23.376] Resposta recebida de 127.0.0.1: 0 ocorrências
+[D 23:57:23.377] Comunicado de encerramento enviado para 127.0.0.1
+[D 23:57:23.377] Conexão com 127.0.0.1 encerrada
+
+============================================================
+RESULTADO FINAL
+============================================================
+Número procurado: 111
+Tamanho do vetor: 500 elementos
+Servidores utilizados: 3/3
+Ocorrências encontradas: 0
+Tempo de distribuição: 177ms
+Tempo total: 195ms
+============================================================
+
+[D 23:57:23.388] Processamento concluído com sucesso!
+
+================================================================================
+LOGS DO SERVIDOR R (SIMULTÂNEO)
+================================================================================
+
+[R 23:57:23.212] Conexão aceita de 127.0.0.1
+[R 23:57:23.226] Pedido recebido de 127.0.0.1 - Vetor com 168 elementos, procurando: 111
+[R 23:57:23.226] Usando 6 threads para processamento paralelo
+[R 23:57:23.228] Contagem concluída: 0 ocorrências em 2ms
+[R 23:57:23.228] Resposta enviada para 127.0.0.1
+[R 23:57:23.288] Comunicado de encerramento recebido de 127.0.0.1
+[R 23:57:23.288] Conexão com 127.0.0.1 encerrada. Aguardando novas conexões...
+[R 23:57:23.288] Conexão aceita de 127.0.0.1
+[R 23:57:23.289] Pedido recebido de 127.0.0.1 - Vetor com 166 elementos, procurando: 111
+[R 23:57:23.289] Usando 6 threads para processamento paralelo
+[R 23:57:23.290] Contagem concluída: 0 ocorrências em 1ms
+[R 23:57:23.290] Resposta enviada para 127.0.0.1
+[R 23:57:23.333] Comunicado de encerramento recebido de 127.0.0.1
+[R 23:57:23.333] Conexão com 127.0.0.1 encerrada. Aguardando novas conexões...
+[R 23:57:23.334] Conexão aceita de 127.0.0.1
+[R 23:57:23.334] Pedido recebido de 127.0.0.1 - Vetor com 166 elementos, procurando: 111
+[R 23:57:23.334] Usando 6 threads para processamento paralelo
+[R 23:57:23.336] Contagem concluída: 0 ocorrências em 2ms
+[R 23:57:23.336] Resposta enviada para 127.0.0.1
+[R 23:57:23.377] Comunicado de encerramento recebido de 127.0.0.1
+[R 23:57:23.377] Conexão com 127.0.0.1 encerrada. Aguardando novas conexões...
+
+================================================================================
+RESULTADO: ✅ TESTE APROVADO
+O número 111 não existe no range [-100, 100], resultado correto: 0 ocorrências
+================================================================================
+
